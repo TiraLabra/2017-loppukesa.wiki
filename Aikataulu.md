@@ -1,6 +1,8 @@
+## Huom: Ekan viikon palautus voi vielä siirtyä riippuen aloitusluennon toteutumisajankohdasta.
+
 # Viikko 1: 
 
-* Palautus 1: perjantai 19.5. klo 23:59
+* Palautus 1: perjantai 28.7. klo 23:59
     * Aihe, käytettävä ohjelmointikieli ja työn laajuus päätetty
         * Jos toteutat jonkin valmiin aiheen javalla (maven tai gradle projektina) ja kaikki on selvää, voit siirtyä suoraan määrittelydokumentin kirjoittamiseen
         * Juttele ennen palautuksen tekemistä ohjaajan kanssa jos haluat toteuttaa työn 5 op laajuisena, omasta aiheesta, muulla kielellä tai on muuten mitään epäselvää
@@ -11,7 +13,7 @@
 
 # Viikko 2:
 
-* Palautus 2: perjantai 26.5. klo 23:59
+* Palautus 2: perjantai 4.8. klo 23:59
     * Dokumentaatio: Kirjoitettu koodi täysin kommentoitua (esim. Javalla tehdyssä työssä Javadoc-kommentit)
     * Viikkoraportti numero 2: ks. [Palautukset](Palautukset)
     * Ohjelma: Aloitettu ydinalueen toteutus käyttäen tarvittaessa esim. Javan valmiita tietorakenteita (ArrayList, HashMap yms.). Nämä korvataan myöhemmin omilla tietorakenteilla, mutta useissa tapauksissa ohjelman toteutus on helpompi aloittaa jostain muusta kuin tietorakenteista
@@ -22,7 +24,7 @@
 * Ensimmäiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon.
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
-* Palautus 3: perjantai 2.6. klo 23:59
+* Palautus 3: perjantai 11.8. klo 23:59
     * Dokumentaatio: Kirjoitettu koodi kommentoitu
     * Viikkoraportti numero 3
     * Ohjelma: Ohjelman ydinalue edennyt, aloitettu mahdollisesti jo omien tietorakenteiden toteutus.
@@ -32,7 +34,7 @@
 
 * Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen
 
-* Palautus 4: perjantai 9.6. klo 23:59
+* Palautus 4: perjantai 18.8. klo 23:59
     * Ensimmäinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
     * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan [toteutusdokumentaatiota](Dokumentaatio#vaaditut-dokumentit)
     * Alitettu [testausdokumentaatio](Dokumentaatio#vaaditut-dokumentit). **5op**
@@ -44,7 +46,7 @@
  
 # Viikko 5:
 
-* Palautus 5: perjantai 16.6. klo 23:59
+* Palautus 5: perjantai 25.8. klo 23:59
    * Toinen vertaisarviointi tehtynä
    * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutusdokumentaatiota kirjoitettu
    * Testausdokumentaatiota kirjoitettu.**5op**
@@ -58,7 +60,7 @@
 * Torstaina 22.6. kello 16-18 exactumin pääsisäänkäynnillä.
 * Ilmoita ohjaajalle jos et pääse paikalle.
 
-# LOPULLINEN PALAUTUS perjantai 23.6. klo 23:59
+# LOPULLINEN PALAUTUS sunnuntai 3.9. klo 23:59
 * Dokumentaatio: 
     * 100% kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
     * Luotu Gittiin **release**. Esim. [näiden](https://github.com/mluukkai/OTM2016/wiki/Viikon-5-paikanpaalla-tehtavat#github-release) ohjeiden mukaan.
