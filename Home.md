@@ -1,13 +1,11 @@
-# Tietorakenteiden harjoitustyö alkukesä 2017
-
-# HUOM: Demotilaisuuteen saavutaan torstaina 22.6. exactumin pääsisäänkäynnille. Laitos on suljettu eikä sisälle pääse ilman avainta.
+# Tietorakenteiden harjoitustyö loppukesä 2017
 
 ## Ohjaaja
 
 * Saska Dönges, saskeli@ircnet, (etunimi@cs.helsinki.fi)
 
 ## Aloitustilaisuus
-Kaikille pakollinen aloitustilaisuus perjantaina 12.5. klo 16-18 luokassa B119.
+**Alustava tieto:** Kaikille pakollinen aloitustilaisuus 24.7. klo 16-18.
 
 Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
 
@@ -15,13 +13,10 @@ Jos et pääse paikalle, ota yhteyttä ohjaajaan.
 Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 
 ## Ohjaus
-* Ohjausta järjestetään perjantaisin 17-19 exactumin luokassa B221 (yläpaja)
-* Ota yhteyttä jos haluaisit tavata johonkin muuhun aikaan
-* **Ohjaus viikolla 21 poikkeuksellisesti Keskiviikkona 17-19**
-* **Ohjaus viikolla 22 poikkeuksellisesti Torstaina 17-19**
+* Ohjauksen järjestämisestä sovitaan aloitustilaisuudessa
 
 ## Demotilaisuus
-[Demotilaisuus](Demotilaisuus) järjestetään torstaina 22.6. kello 16-18 exactumin pääsisäänkäynnin välittömässä läheisyydessä. Ilmoita mahdollisimman hyvissä ajoin jos et pääse paikalle.
+[Demotilaisuus](Demotilaisuus) **TBD**
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (3 tai 5) perusteella n. 80 tuntia. Varaudu siis käyttämään työhön 16 tuntia viikossa jokaisella viikolla.
