@@ -1,5 +1,3 @@
-## Huom: Ekan viikon palautus voi vielä siirtyä riippuen aloitusluennon toteutumisajankohdasta.
-
 # Viikko 1: 
 
 * Palautus 1: perjantai 28.7. klo 23:59
