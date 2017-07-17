@@ -5,7 +5,7 @@
 * Saska Dönges, saskeli@ircnet, (etunimi@cs.helsinki.fi)
 
 ## Aloitustilaisuus
-**Alustava tieto:** Kaikille pakollinen aloitustilaisuus 24.7. klo 16-18.
+Kaikille pakollinen aloitustilaisuus 24.7. klo 16-18 Exactumin luokassa B222.
 
 Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
 
