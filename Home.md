@@ -13,7 +13,9 @@ Jos et pääse paikalle, ota yhteyttä ohjaajaan.
 Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 
 ## Ohjaus
-* Ohjauksen järjestämisestä sovitaan aloitustilaisuudessa
+Ohjausta järjestetään perjantaisin 17-19 alkaen 5.8.
+
+Ekalla viikolla ei siis ohjausta.
 
 ## Demotilaisuus
 [Demotilaisuus](Demotilaisuus) **TBD**
