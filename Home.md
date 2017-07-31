@@ -13,7 +13,7 @@ Jos et pääse paikalle, ota yhteyttä ohjaajaan.
 Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 
 ## Ohjaus
-Ohjausta järjestetään perjantaisin 17-19 alkaen 5.8.
+Ohjausta järjestetään luokassa B221 perjantaisin 17-19 alkaen 5.8.
 
 Ekalla viikolla ei siis ohjausta.
 
