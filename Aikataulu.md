@@ -55,8 +55,7 @@
 
 ## Demotilaisuus
 
-* Torstaina 22.6. kello 16-18 exactumin pääsisäänkäynnillä.
-* Ilmoita ohjaajalle jos et pääse paikalle.
+* TBD
 
 # LOPULLINEN PALAUTUS sunnuntai 3.9. klo 23:59
 * Dokumentaatio: 
