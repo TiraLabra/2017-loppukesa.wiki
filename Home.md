@@ -18,7 +18,7 @@ Ohjausta järjestetään luokassa B221 perjantaisin 17-19 alkaen 4.8.
 Ekalla viikolla ei siis ohjausta.
 
 ## Demotilaisuus
-[Demotilaisuus](Demotilaisuus) **TBD**
+[Demotilaisuus](Demotilaisuus) 23.8. luokassa **BK107** (alapaja)
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (3 tai 5) perusteella n. 80 tuntia. Varaudu siis käyttämään työhön 16 tuntia viikossa jokaisella viikolla.
