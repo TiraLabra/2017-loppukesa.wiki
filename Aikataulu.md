@@ -55,7 +55,8 @@
 
 ## Demotilaisuus
 
-* TBD
+* Demotilaisuus järjestetään keskiviikkona 23.8. kello 16 luokassa BK107 (alapaja).
+* Ota yhteyttä ohjaajaan jos et pääse paikalle.
 
 # LOPULLINEN PALAUTUS sunnuntai 3.9. klo 23:59
 * Dokumentaatio: 
